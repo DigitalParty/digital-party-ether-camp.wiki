@@ -7,6 +7,12 @@
 ## Using Digital Party
 - [[Parity Wallet]]
 
+## Rights Management
+- [[Rights Management]]
+
+## Voting System
+- [[Voting System]]
+
 ## Security
 - [[Consensus Algorithms]]
 - [[Hardware Security Module]]
