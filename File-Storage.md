@@ -15,3 +15,5 @@ IPFS
 Swarm (Ethereum)
 
 
+* Make sure we are GDPR compliant
+
