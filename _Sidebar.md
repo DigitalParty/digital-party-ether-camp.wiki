@@ -13,7 +13,7 @@
 ## Product
 
 ### Good Practices
-- (The-five-types-model)[[https://github.com/DigitalParty/digital-party-ether-camp/wiki/The-five-types-model]]
+- [https://github.com/DigitalParty/digital-party-ether-camp/wiki/The-five-types-model](The five types model)
 
 ### Technologies
 - [[Ethereum]]
