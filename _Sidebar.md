@@ -20,3 +20,9 @@
 
 ### Technologies
 - [[Ethereum]]
+- [[Solidity Librairies]]
+- [[Javascript Librairies]]
+
+### Product Use Cases
+- [[UN 2.0]]
+- [[Digital Party]]
