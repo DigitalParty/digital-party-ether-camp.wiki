@@ -35,6 +35,7 @@
 
 ### Good Practices
 - [The five types model](https://github.com/DigitalParty/digital-party-ether-camp/wiki/The-five-types-model)
+- [ConsenSys - Smart Contract Best Practices](https://github.com/ConsenSys/smart-contract-best-practices)
 
 ### Technologies
 - [[Ethereum]]
