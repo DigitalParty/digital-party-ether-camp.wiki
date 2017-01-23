@@ -38,7 +38,7 @@
 
 ### Technologies
 - [[Ethereum]]
-- [[Solidity Librairies]]
+- [[Solidity Contract Librairies]]
 - [[Javascript Librairies]]
 
 ### Product Use Cases
