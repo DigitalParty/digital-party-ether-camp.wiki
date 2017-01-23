@@ -30,6 +30,7 @@
 
 ### Overview
 - [[Overview]]
+- [[Contract managing contracts (CMCs)]]
 
 ### Good Practices
 - [The five types model](https://github.com/DigitalParty/digital-party-ether-camp/wiki/The-five-types-model)
