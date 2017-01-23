@@ -7,5 +7,8 @@
 ## Using Digital Party
 - [[Parity Wallet]]
 
+## Security
+- [[Consensus Algorithms]]
+
 ## Technologies
 - [[Ethereum]]
