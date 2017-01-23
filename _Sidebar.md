@@ -13,7 +13,7 @@
 ## Product
 
 ### Good Practices
-- [[Systems of smart contracts the five types model (Monax)]]
+- [[https://github.com/DigitalParty/digital-party-ether-camp/wiki/The-five-types-model]]
 
 ### Technologies
 - [[Ethereum]]
