@@ -41,6 +41,12 @@
 - [[Solidity Contract Librairies]]
 - [[Javascript Librairies]]
 
+### Quality Assurance
+- [[Testing Solidity Contracts]]
+- [[Lint & Formal Verification]]
+- [[Natural Specification Format]]
+- [[UI Testing]]
+
 ### Product Use Cases
 - [[UN 2.0]]
 - [[Digital Party]]
