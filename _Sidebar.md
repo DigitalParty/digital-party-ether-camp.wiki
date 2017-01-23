@@ -10,5 +10,6 @@
 ## Security
 - [[Consensus Algorithms]]
 
-## Technologies
+## Tech
+### Technologies
 - [[Ethereum]]
