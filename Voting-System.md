@@ -1,3 +1,5 @@
+https://blog.colony.io/towards-better-ethereum-voting-protocols-7e54cb5a0119#.atjsxik08
+
 http://ncase.me/ballot/
 
 http://schiener.me/2015/voting-on-ethereum-analysis/
