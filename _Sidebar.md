@@ -10,6 +10,9 @@
 ## Security
 - [[Consensus Algorithms]]
 
+## Identity Management
+- [[Identity]]
+
 ## File Storage
 - [[File Storage]]
 
