@@ -12,6 +12,6 @@
 
 ## Product
 ### Good Practices
-- [[FiveContracts]]
+- [[Systems of smart contracts the five types model (Monax)]]
 ### Technologies
 - [[Ethereum]]
