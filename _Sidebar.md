@@ -11,7 +11,9 @@
 - [[Consensus Algorithms]]
 
 ## Product
+
 ### Good Practices
 - [[Systems of smart contracts the five types model (Monax)]]
+
 ### Technologies
 - [[Ethereum]]
