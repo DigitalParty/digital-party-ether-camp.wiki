@@ -1,4 +1,4 @@
-** File Storage can allow cost efficient and secure data management! **
+**File Storage can allow cost efficient and secure data management!**
 
 Multiple decentralized storage systems exist:
 
