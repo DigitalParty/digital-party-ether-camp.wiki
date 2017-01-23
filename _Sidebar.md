@@ -10,6 +10,9 @@
 ## Security
 - [[Consensus Algorithms]]
 
+## File Storage
+- [[File Storage]]
+
 ## Product
 
 ### Good Practices
