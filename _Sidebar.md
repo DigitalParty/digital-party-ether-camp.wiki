@@ -41,6 +41,7 @@
 - [[Ethereum]]
 - [[Solidity Contract Librairies]]
 - [[Javascript Librairies]]
+- [[BlockStack]]
 
 ### User Interface
 - [[User Interface - Node compatibility]]
