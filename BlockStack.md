@@ -1,0 +1,1 @@
+Ethereum dapps (decentralized apps) can be built on Blockstack. The key with Blockstack apps is they use the Blockstack Identity System and Blockstack Storage. Other components can definitely utilize Ethereum smart contracts.
